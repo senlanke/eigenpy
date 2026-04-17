@@ -1,4 +1,13 @@
-*~
-*build*/
-# pixi environments
-.pixi
+# Cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.cache/
+.hypothesis/
+.pyre/
+.pytype/
+.ruff_cache/
+.dmypy.json
+.ipynb_checkpoints/
